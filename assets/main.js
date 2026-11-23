@@ -88,7 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Kontaktformular: sendet die Anfrage über Web3Forms direkt an die Mailadresse.
   // Ohne Zugangsschlüssel (data-key) öffnet sich stattdessen das E-Mail-Programm.
-  const form = document.querySelector("form.form");
+  const form = document.querySelector("form.form:not(.leadform)");
   if (form) {
     const status = form.querySelector(".form-status");
     const button = form.querySelector("button[type=submit]");
@@ -131,6 +131,45 @@ document.addEventListener("DOMContentLoaded", () => {
         showStatus("Das hat leider nicht geklappt. Schreib mir bitte direkt an " + form.dataset.mail + ".", "err");
       } finally {
         button.disabled = false;
+      }
+    });
+  }
+
+  // Leitfaden-Formular: sendet den Kontakt über Web3Forms an die Mailadresse und zeigt danach den Download.
+  const lead = document.querySelector("form.leadform");
+  if (lead) {
+    const leadStatus = lead.querySelector(".form-status");
+    const leadButton = lead.querySelector("button[type=submit]");
+    const done = document.querySelector("[data-lead-done]");
+    const setLead = (text, cls) => {
+      leadStatus.textContent = text;
+      leadStatus.className = "form-status " + (cls || "");
+    };
+    lead.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      if (!lead.reportValidity()) return;
+      leadButton.disabled = true;
+      setLead("Wird gesendet …");
+      try {
+        const data = new FormData(lead);
+        data.append("access_key", lead.dataset.key);
+        data.append("subject", "Neuer Lead: Leitfaden Webseite mit KI");
+        data.append("from_name", "SG-Impact Leitfaden");
+        data.append("einwilligung_text", lead.querySelector(".consent-text").textContent.trim());
+        data.append("zeitpunkt", new Date().toISOString());
+        const res = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          body: data,
+          headers: { Accept: "application/json" },
+        });
+        const json = await res.json();
+        if (!json.success) throw new Error(json.message || "Versand fehlgeschlagen");
+        lead.hidden = true;
+        done.hidden = false;
+        done.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+      } catch (err) {
+        setLead("Das hat leider nicht geklappt. Bitte versuch es noch einmal oder schreib mir an " + lead.dataset.mail + ".", "err");
+        leadButton.disabled = false;
       }
     });
   }

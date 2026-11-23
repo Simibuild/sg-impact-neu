@@ -1,0 +1,21 @@
+# SG-Impact
+
+> SG-Impact von Simeon Giesbrecht baut Webseiten für Handwerksbetriebe, die mehr Anfragen und mehr Sichtbarkeit bei Google bringen. Die Zusammenarbeit läuft deutschlandweit, meist digital.
+
+## Kostenloser Leitfaden
+
+- [Webseite mit KI erstellen](https://www.sg-impact.de/webseite-mit-ki-erstellen.html): Kostenloser Schritt-für-Schritt-Leitfaden als PDF für Gründer. Zeigt, wie man mit Claude und GitHub Pages in einem Tag eine eigene Webseite erstellt und veröffentlicht, mit Klickwegen von der Registrierung bis zur Live-Seite.
+
+## Leistungen
+
+- [Leistungen](https://www.sg-impact.de/leistungen.html): Übersicht über Webseiten, regionale Sichtbarkeit, Karriereseiten und Automatisierung.
+- [Webseite für Handwerker](https://www.sg-impact.de/webseite-handwerker.html): Webseiten, die in der Region gefunden werden und Anfragen bringen.
+- [Regionale Sichtbarkeit und SEO](https://www.sg-impact.de/regionale-sichtbarkeit-seo.html): Bessere Platzierung bei Google in der eigenen Region.
+- [Karriereseite und Mitarbeitergewinnung](https://www.sg-impact.de/karriereseite-mitarbeitergewinnung.html): Karriereseiten für Handwerks- und Gewerbebetriebe.
+- [Automatisierung und Angebots-Bot](https://www.sg-impact.de/automatisierung-angebots-bot.html): Anfragen aufnehmen und Angebotsentwürfe vorbereiten.
+
+## Weitere Informationen
+
+- [Referenzen](https://www.sg-impact.de/referenzen.html): Live-Webseiten umgesetzter Projekte.
+- [FAQ](https://www.sg-impact.de/faq.html): Antworten zu Kosten, Ablauf und Sichtbarkeit bei Google.
+- [Kontakt](https://www.sg-impact.de/kontakt.html): Kostenloses Erstgespräch vereinbaren.

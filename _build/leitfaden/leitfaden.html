@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>In 1 Tag zur eigenen Webseite: Leitfaden für Gründer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--bg:#FBF7F2;--ink:#2A1D17;--ink2:#5E4D44;--line:#EADFD6;--acc:#C94F1A;--acc2:#A93F12;--soft:#FCE6DA;--tint:#FDF1E9}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#fff}
+body{font-family:"Plus Jakarta Sans",Arial,sans-serif;color:var(--ink2);font-size:10pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2,h3{font-family:"Bricolage Grotesque","Plus Jakarta Sans",Arial,sans-serif;color:var(--ink);letter-spacing:-.02em;line-height:1.1;margin:0}
+p{margin:0 0 3mm}
+strong{color:var(--ink)}
+.page{position:relative;width:210mm;height:297mm;padding:15mm 16mm 18mm;background:var(--bg);overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:8pt;color:var(--ink2);padding-bottom:4mm;border-bottom:1px solid var(--line);margin-bottom:8mm}
+.top img{height:9mm;width:auto}
+.foot{position:absolute;left:16mm;right:16mm;bottom:8mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--ink2)}
+h2{font-size:23pt;margin-bottom:3mm}
+h3{font-size:12.5pt;margin:5mm 0 2mm}
+.lead{font-size:11pt;color:var(--ink2);margin-bottom:5mm}
+.badge{display:inline-flex;align-items:center;gap:3mm;margin-bottom:3mm}
+.badge b{display:grid;place-items:center;width:10mm;height:10mm;border-radius:50%;background:var(--acc);color:#fff;font-family:"Bricolage Grotesque",Arial,sans-serif;font-size:13pt}
+.badge span{font-size:8.5pt;font-weight:700;color:var(--acc2);letter-spacing:.04em;text-transform:uppercase}
+.k{display:inline-block;background:#fff;border:1px solid #E3D3C6;border-radius:1.4mm;padding:0 1.6mm;font-weight:600;color:var(--ink);font-size:9.3pt;white-space:nowrap}
+.box{border-radius:3mm;padding:4mm 5mm;margin:4mm 0;border:1px solid var(--line);background:#fff}
+.box.tip{background:var(--tint);border-color:#F0D2C0}
+.box.warn{background:#FFF6E0;border-color:#F1D79A}
+.box b.t{display:block;font-family:"Bricolage Grotesque",Arial,sans-serif;font-size:10.5pt;color:var(--ink);margin-bottom:1mm}
+.box p:last-child{margin-bottom:0}
+ol.st{list-style:none;counter-reset:s;margin:0 0 3mm;padding:0}
+ol.st>li{counter-increment:s;position:relative;padding:0 0 3.2mm 10mm}
+ol.st>li::before{content:counter(s);position:absolute;left:0;top:.3mm;width:6.4mm;height:6.4mm;border-radius:50%;background:var(--soft);color:var(--acc2);font-weight:700;font-size:9pt;display:grid;place-items:center;line-height:6.4mm;text-align:center}
+ul.ck{list-style:none;margin:0 0 3mm;padding:0}
+ul.ck li{position:relative;padding:0 0 2.4mm 8mm}
+ul.ck li::before{content:"";position:absolute;left:0;top:.7mm;width:4.4mm;height:4.4mm;border:1.5px solid var(--acc);border-radius:1.2mm;background:#fff}
+ul.pl{margin:0 0 3mm;padding-left:5mm}
+ul.pl li{margin-bottom:1.6mm}
+code,.mono{font-family:"SF Mono",Menlo,Consolas,monospace;font-size:8.6pt}
+pre.prompt{margin:3mm 0;padding:4.5mm 5mm;background:#2B1E18;color:#F7E9DD;border-radius:3mm;font-family:"SF Mono",Menlo,Consolas,monospace;font-size:8.3pt;line-height:1.55;white-space:pre-wrap}
+pre.prompt .ph{color:#F6B07C}
+table.t{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:3mm;overflow:hidden;margin:3mm 0 4mm}
+table.t th,table.t td{padding:3mm 4mm;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:9.4pt}
+table.t th{color:var(--ink);width:34%}
+table.t tr:last-child th,table.t tr:last-child td{border-bottom:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+.card{background:#fff;border:1px solid var(--line);border-radius:3mm;padding:4mm 5mm}
+.card h3{margin-top:0}
+/* Cover */
+.cover{background:linear-gradient(150deg,#FBD9C4 0,#FBF7F2 46%,#FBF7F2 100%)}
+.cover .top{border-bottom:0}
+.cover h1{font-size:44pt;margin:14mm 0 6mm;max-width:150mm}
+.cover h1 em{font-style:normal;color:var(--acc)}
+.cover .sub{font-size:14pt;color:var(--ink2);max-width:140mm;margin-bottom:10mm}
+.mock{position:absolute;right:16mm;bottom:34mm;width:118mm;background:#fff;border:1px solid var(--line);border-radius:4mm;box-shadow:0 8mm 16mm rgba(120,50,15,.2);overflow:hidden}
+.mock .bar{display:flex;gap:1.6mm;padding:3mm 4mm;background:#F6EEE7;border-bottom:1px solid var(--line)}
+.mock .bar i{width:2.4mm;height:2.4mm;border-radius:50%;background:#E2CFC2}
+.mock .body{padding:6mm}
+.mock .l1{height:5mm;width:62%;background:var(--acc);border-radius:1.4mm;margin-bottom:3mm}
+.mock .l2{height:2.6mm;width:92%;background:#EADFD6;border-radius:1mm;margin-bottom:2mm}
+.mock .l3{height:2.6mm;width:70%;background:#EADFD6;border-radius:1mm;margin-bottom:5mm}
+.mock .btnm{display:inline-block;height:6.5mm;width:30mm;background:var(--acc);border-radius:99mm}
+.mock .row{display:flex;gap:3mm;margin-top:6mm}
+.mock .row div{flex:1;height:18mm;border-radius:2mm;background:var(--tint);border:1px solid #F0D2C0}
+.cover .by{position:absolute;left:16mm;bottom:20mm;font-size:10pt}
+.cover .by strong{display:block;font-size:12pt}
+.cover .stand{position:absolute;left:16mm;bottom:12mm;font-size:8.5pt}
+/* Abschluss */
+.endcta{background:linear-gradient(135deg,#D9622A,var(--acc2));color:#fff;border-radius:4mm;padding:6mm 7mm;margin-top:5mm}
+.endcta h3{color:#fff;margin:0 0 2mm;font-size:15pt}
+.endcta p{color:rgba(255,255,255,.94);margin:0 0 2mm}
+.endcta .u{font-weight:700;font-size:11pt;color:#fff}
+</style>
+</head>
+<body>
+
+<!-- 1 Cover -->
+<section class="page cover">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden für Gründer</span></div>
+<h1>In <em>1 Tag</em> zur eigenen Webseite</h1>
+<p class="sub">Mit KI und GitHub, ohne Agentur und ohne hohe Kosten. Die Schritt-für-Schritt-Anleitung, bei der jeder Klick erklärt ist.</p>
+<div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="l1"></div><div class="l2"></div><div class="l3"></div><span class="btnm"></span><div class="row"><div></div><div></div><div></div></div></div></div>
+<div class="by"><strong>Simeon Giesbrecht</strong>SG-Impact, Webseiten für Betriebe</div>
+<div class="stand">Stand: November 2026</div>
+</section>
+
+<!-- 2 Überblick -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<h2>Das erreichst du heute</h2>
+<p class="lead">Am Ende dieses Tages hast du eine echte Webseite mit deinem Betrieb, deinen Leistungen und deinen Kontaktdaten. Sie ist online, auf dem Handy gut lesbar und bereit für Google.</p>
+<div class="two">
+<div class="card"><h3>Was du brauchst</h3><ul class="pl"><li>Einen Computer mit Internet</li><li>Eine E-Mail-Adresse</li><li>Deine Infos zum Betrieb (Checkliste folgt)</li><li>Ein paar Fotos, wenn du welche hast</li><li>Einen ruhigen Tag</li></ul></div>
+<div class="card"><h3>Was du nicht brauchst</h3><ul class="pl"><li>Programmierkenntnisse</li><li>Eine Agentur</li><li>Ein teures Hosting</li><li>Ein Baukasten-Abo</li></ul></div>
+</div>
+<h3>Dein Tagesplan (Richtwerte)</h3>
+<table class="t">
+<tr><th>Schritt 1 bis 3</th><td>Infos sammeln und Claude die Seite schreiben lassen, ungefähr 3 Stunden</td></tr>
+<tr><th>Schritt 4 bis 6</th><td>GitHub einrichten und die Seite veröffentlichen, ungefähr 1 Stunde</td></tr>
+<tr><th>Schritt 7</th><td>Impressum und Datenschutz ergänzen, ungefähr 1 Stunde</td></tr>
+<tr><th>Schritt 8 und 9</th><td>Eigene Domain (optional) und Google, ungefähr 1 Stunde</td></tr>
+</table>
+<h3>Was es kostet</h3>
+<table class="t">
+<tr><th>Hosting bei GitHub Pages</th><td>Im kostenlosen GitHub-Konto enthalten</td></tr>
+<tr><th>KI mit Claude</th><td>Start mit kostenlosem Konto möglich, es hat Nutzungslimits. Bezahlpläne laut Preisübersichten zuletzt rund 20 US-Dollar im Monat. Aktuelle Preise: claude.com/pricing.</td></tr>
+<tr><th>Eigene Domain</th><td>Optional. Die Jahresgebühr legt der Domain-Anbieter fest. Ohne eigene Domain läuft deine Seite unter einer github.io-Adresse.</td></tr>
+</table>
+<div class="box tip"><b class="t">So liest du diesen Leitfaden</b><p>Felder wie <span class="k">Settings</span> zeigen dir, was du anklickst. Oberflächen ändern sich manchmal. Heißt ein Button anders, suche den ähnlichsten Begriff.</p></div>
+<div class="foot"><span>SG-Impact</span><span>2</span></div>
+</section>
+
+<!-- 3 Schritt 1 -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<div class="badge"><b>1</b><span>Vorbereitung</span></div>
+<h2>Sammle deine Infos</h2>
+<p class="lead">Je besser deine Angaben, desto besser wird die Seite. Lege alles in einem Dokument bereit, dann kopierst du es später in einem Rutsch zu Claude.</p>
+<h3>Checkliste</h3>
+<ul class="ck">
+<li><strong>Name des Betriebs</strong> und dein Name</li>
+<li><strong>Was du anbietest:</strong> 3 bis 6 Leistungen, jeweils ein Satz</li>
+<li><strong>Wo du arbeitest:</strong> Ort und Umkreis, zum Beispiel "Köln und Umgebung"</li>
+<li><strong>Was dich besser macht:</strong> 2 bis 3 Punkte, die stimmen (zum Beispiel Meisterbetrieb, schnelle Termine, feste Preise)</li>
+<li><strong>Kontakt:</strong> Telefon, E-Mail, Anschrift, Öffnungs- oder Erreichbarkeitszeiten</li>
+<li><strong>Dein Ablauf:</strong> Wie läuft eine Zusammenarbeit ab, in 3 bis 4 Schritten?</li>
+<li><strong>Fotos:</strong> dein Logo, ein Foto von dir, 3 bis 6 Arbeitsbeispiele</li>
+<li><strong>Wunschfarbe</strong> oder die Farben deines Logos</li>
+<li><strong>Impressumsdaten:</strong> Anschrift, Steuernummer oder USt-IdNr., Kammer, falls vorhanden</li>
+</ul>
+<div class="box warn"><b class="t">Nur Wahres einsetzen</b><p>Erfinde keine Bewertungen, Referenzen oder Zahlen. Wenn du noch keine Kunden hast, lass den Bereich einfach weg. Eine ehrliche Seite wirkt besser als eine geschönte.</p></div>
+<div class="box tip"><b class="t">Fotos klein halten</b><p>Große Fotos machen deine Seite langsam. Verkleinere sie vorher auf etwa 1600 Pixel Breite. Das geht mit der Vorschau-App auf dem Mac oder mit der Fotos-App unter Windows.</p></div>
+<div class="foot"><span>SG-Impact</span><span>3</span></div>
+</section>
+
+<!-- 4 Schritt 2 -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<div class="badge"><b>2</b><span>Claude-Konto</span></div>
+<h2>Lege dein Konto bei Claude an</h2>
+<p class="lead">Claude ist die KI von Anthropic. Sie schreibt dir aus deinen Angaben die komplette Seite.</p>
+<ol class="st">
+<li>Öffne im Browser <span class="k">claude.ai</span>.</li>
+<li>Klicke auf die Anmeldung und wähle, ob du dich mit deiner E-Mail-Adresse oder mit deinem Google-Konto anmeldest.</li>
+<li>Bei der Anmeldung per E-Mail bekommst du einen Link oder Code. Öffne deine E-Mails und bestätige damit deine Adresse.</li>
+<li>Möglicherweise fragt Claude nach deiner Handynummer, um dich zu bestätigen. Gib sie ein und tippe den Code ein, den du per SMS bekommst.</li>
+<li>Gib deinen Namen ein und bestätige die Nutzungsbedingungen. Lies sie dir vorher kurz durch.</li>
+<li>Du landest im Chat. Unten steht das Eingabefeld, in das du später deine Vorlage einfügst.</li>
+</ol>
+<div class="box"><b class="t">Kostenloses Konto oder Bezahlplan?</b><p>Starte mit dem kostenlosen Konto. Es hat Nutzungslimits. Wenn Claude dich mitten am Tag bremst, kannst du eine Pause machen und später weitermachen oder bei Bedarf einen Bezahlplan wählen. Die aktuellen Preise stehen auf <span class="k">claude.com/pricing</span>.</p></div>
+<h3>Eine Funktion einschalten</h3>
+<p>Claude kann Webseiten in einem eigenen Fenster neben dem Chat anzeigen. So siehst du sofort, wie deine Seite aussieht. Wenn du keine Vorschau siehst, öffne <span class="k">Einstellungen</span> und suche im Bereich <span class="k">Fähigkeiten</span> nach der Option für Code-Ausführung und Dateierstellung. Schalte sie ein.</p>
+<div class="box tip"><b class="t">Datenschutz-Tipp</b><p>Gib Claude nur Angaben, die später ohnehin öffentlich auf deiner Seite stehen. Lade keine privaten Kundendaten hoch.</p></div>
+<div class="foot"><span>SG-Impact</span><span>4</span></div>
+</section>
+
+<!-- 5 Schritt 3a -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<div class="badge"><b>3</b><span>Die Seite schreiben lassen</span></div>
+<h2>Die Vorlage für Claude</h2>
+<p class="lead">Kopiere die Vorlage, ersetze alles in den eckigen Klammern durch deine Angaben aus Schritt 1 und füge sie in das Eingabefeld von Claude ein. Schicke sie mit der Eingabetaste ab.</p>
+<pre class="prompt">Du bist ein erfahrener Webdesigner und Texter für kleine
+Betriebe in Deutschland. Erstelle mir eine komplette, moderne
+Webseite als EINE Datei namens index.html mit eingebettetem
+CSS und wenig JavaScript.
+
+Mein Betrieb: <span class="ph">[Name]</span>, <span class="ph">[Branche oder Gewerk]</span>
+Region: <span class="ph">[Ort und Umkreis]</span>
+Leistungen: <span class="ph">[3 bis 6 Leistungen, je ein Satz]</span>
+Was mich besser macht: <span class="ph">[2 bis 3 wahre Punkte]</span>
+Kontakt: Telefon <span class="ph">[...]</span>, E-Mail <span class="ph">[...]</span>,
+Anschrift <span class="ph">[...]</span>
+Ablauf der Zusammenarbeit: <span class="ph">[3 bis 4 Schritte]</span>
+Farben: <span class="ph">[Wunschfarbe oder Logo-Farben]</span>
+
+Aufbau: Kopfbereich mit Firmenname und Telefon-Button,
+Startbereich mit klarer Überschrift und Anfrage-Button,
+Leistungen, Über mich, Ablauf, Kontakt, Fußzeile mit Links
+auf impressum.html und datenschutz.html.
+
+Regeln:
+- Zuerst fürs Handy gestalten, schnelle Ladezeit.
+- Keine externen Schriften, keine externen Skripte,
+  keine Cookies, kein Kontaktformular. Kontakt nur über
+  Telefon-, E-Mail- und WhatsApp-Links.
+- Texte auf Deutsch, kurz, konkret, ohne Floskeln.
+- Erfinde keine Bewertungen, Zahlen oder Referenzen.
+- Setze für Fotos Platzhalter mit passendem Alt-Text.
+- Füge Title, Meta-Description, saubere Überschriften
+  und strukturierte Daten (LocalBusiness) für Google ein.</pre>
+<div class="box tip"><b class="t">Warum diese Regeln?</b><p>"Keine externen Schriften" und "keine Cookies" halten deine Seite schnell und die Datenschutzerklärung kurz. "Erfinde nichts" verhindert, dass Claude Dinge behauptet, die nicht stimmen.</p></div>
+<div class="foot"><span>SG-Impact</span><span>5</span></div>
+</section>
+
+<!-- 6 Schritt 3b -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<div class="badge"><b>3</b><span>Die Seite schreiben lassen</span></div>
+<h2>Prüfen, nachbessern, Code kopieren</h2>
+<ol class="st">
+<li>Claude baut die Seite und zeigt sie dir in der Vorschau. Scrolle einmal komplett durch und lies jeden Text.</li>
+<li>Prüfe: Stimmen Name, Telefon, E-Mail, Anschrift und Leistungen? Steht nichts darin, was nicht stimmt?</li>
+<li>Schreibe Claude im Chat, was du ändern willst. Beispiele stehen unten.</li>
+<li>Wenn alles passt, schreibe: <em>"Gib mir den vollständigen Code der Seite in einem einzigen Codeblock, damit ich ihn kopieren kann."</em></li>
+<li>Klicke beim Codeblock auf <span class="k">Kopieren</span>. Der Code liegt jetzt in deiner Zwischenablage. Du brauchst ihn gleich bei GitHub.</li>
+</ol>
+<h3>Änderungswünsche, die gut funktionieren</h3>
+<ul class="pl">
+<li>"Mach die Überschrift auf der Startseite kürzer und nenne meine Region."</li>
+<li>"Ersetze die Farbe durch #C94F1A und mache die Buttons besser sichtbar."</li>
+<li>"Schreibe den Abschnitt Über mich in der Ich-Form und nenne, dass ich Meisterbetrieb bin."</li>
+<li>"Füge einen Button hinzu, der per WhatsApp zu meiner Nummer führt."</li>
+<li>"Prüfe die Seite auf Tippfehler und auf Texte, die nicht zu meinem Betrieb passen."</li>
+<li>"Mache die Seite auf dem Handy noch übersichtlicher."</li>
+</ul>
+<div class="box warn"><b class="t">Lies jeden Satz selbst</b><p>KI schreibt gut, kann sich aber irren. Du bist verantwortlich für das, was auf deiner Seite steht. Prüfe vor allem Preise, Versprechen und Fachangaben.</p></div>
+<div class="box tip"><b class="t">Der Chat läuft zu lang?</b><p>Wenn Claude langsamer wird oder Dinge vergisst, starte einen neuen Chat. Füge dort deinen letzten Code ein und schreibe: "Das ist meine aktuelle Seite. Ändere bitte nur Folgendes: ..."</p></div>
+<div class="foot"><span>SG-Impact</span><span>6</span></div>
+</section>
+
+<!-- 7 Schritt 4 -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<div class="badge"><b>4</b><span>GitHub-Konto</span></div>
+<h2>Lege dein Konto bei GitHub an</h2>
+<p class="lead">GitHub ist eine Plattform, auf der Webseiten-Dateien liegen. Mit der Funktion GitHub Pages wird daraus eine öffentliche Webseite. Das ist im kostenlosen Konto enthalten.</p>
+<ol class="st">
+<li>Öffne <span class="k">github.com</span> und klicke auf <span class="k">Sign up</span>.</li>
+<li>Gib deine E-Mail-Adresse ein und klicke auf <span class="k">Continue</span>.</li>
+<li>Wähle ein Passwort. Nimm ein langes, das du nirgends sonst benutzt, und speichere es in einem Passwort-Manager.</li>
+<li>Wähle einen <strong>Benutzernamen</strong>. Achtung: Er wird später Teil deiner Webseiten-Adresse, zum Beispiel <span class="k">malerbetrieb-mueller.github.io</span>. Nimm etwas, das zu deinem Betrieb passt, ohne Leerzeichen.</li>
+<li>Löse das Bestätigungs-Rätsel und klicke auf <span class="k">Create account</span>.</li>
+<li>GitHub schickt dir einen Code per E-Mail. Gib ihn ein.</li>
+<li>Wenn GitHub Fragen zu deinen Interessen stellt, kannst du sie überspringen. Wähle den kostenlosen Plan (<span class="k">Free</span>).</li>
+</ol>
+<div class="box tip"><b class="t">Warum der Benutzername wichtig ist</b><p>Ohne eigene Domain lautet deine Adresse <span class="k">benutzername.github.io</span>. Der Name lässt sich später ändern, aber dann ändert sich auch die Adresse. Überlege kurz, bevor du ihn festlegst.</p></div>
+<div class="box"><b class="t">Wichtig zu wissen</b><p>Damit GitHub Pages im kostenlosen Konto funktioniert, muss dein Repository öffentlich sein. Das bedeutet: Jeder kann die Dateien deiner Seite sehen. Das ist bei einer öffentlichen Webseite ohnehin der Fall. Lege dort aber keine privaten Dokumente ab.</p></div>
+<div class="foot"><span>SG-Impact</span><span>7</span></div>
+</section>
+
+<!-- 8 Schritt 5 -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<div class="badge"><b>5</b><span>Repository und Datei</span></div>
+<h2>Lege den Ordner für deine Seite an</h2>
+<p class="lead">Bei GitHub heißt ein Ordner für ein Projekt "Repository". Du legst eines an und fügst deinen Code als Datei index.html ein.</p>
+<h3>Repository erstellen</h3>
+<ol class="st">
+<li>Klicke oben rechts auf das <span class="k">+</span> und dann auf <span class="k">New repository</span>.</li>
+<li>Bei <span class="k">Repository name</span> trägst du genau <span class="k">benutzername.github.io</span> ein, mit deinem Benutzernamen. Beispiel: <span class="k">malerbetrieb-mueller.github.io</span>. So wird deine Adresse kurz und sauber.</li>
+<li>Wähle <span class="k">Public</span>.</li>
+<li>Setze den Haken bei <span class="k">Add a README file</span>. So ist das Repository nicht leer.</li>
+<li>Klicke auf <span class="k">Create repository</span>.</li>
+</ol>
+<h3>Die Seite hineinlegen</h3>
+<ol class="st">
+<li>Klicke im Repository auf <span class="k">Add file</span> und dann auf <span class="k">Create new file</span>.</li>
+<li>Gib bei <span class="k">Name your file</span> genau <span class="k">index.html</span> ein.</li>
+<li>Klicke in das große Textfeld und füge den kopierten Code von Claude ein. Auf dem Mac mit <span class="k">Cmd + V</span>, unter Windows mit <span class="k">Strg + V</span>.</li>
+<li>Klicke oben rechts auf <span class="k">Commit changes</span> und im Fenster noch einmal auf <span class="k">Commit changes</span>.</li>
+</ol>
+<div class="box warn"><b class="t">Der Dateiname muss stimmen</b><p>Die Startseite muss genau <span class="k">index.html</span> heißen, klein geschrieben, mit der Endung .html. Sonst zeigt deine Adresse später nur einen Fehler.</p></div>
+<div class="box tip"><b class="t">Fotos hochladen</b><p>Klicke im Repository auf <span class="k">Add file</span> und dann auf <span class="k">Upload files</span>. Ziehe deine verkleinerten Fotos hinein und bestätige mit <span class="k">Commit changes</span>. Sage Claude danach, wie die Dateien heißen, damit es sie in die Seite einbaut.</p></div>
+<div class="foot"><span>SG-Impact</span><span>8</span></div>
+</section>
+
+<!-- 9 Schritt 6 -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<div class="badge"><b>6</b><span>Veröffentlichen</span></div>
+<h2>Schalte GitHub Pages ein</h2>
+<ol class="st">
+<li>Klicke im Repository oben im Reiter auf <span class="k">Settings</span>.</li>
+<li>Klicke in der linken Leiste auf <span class="k">Pages</span>.</li>
+<li>Suche den Bereich <span class="k">Build and deployment</span>. Bei <span class="k">Source</span> wählst du <span class="k">Deploy from a branch</span>.</li>
+<li>Bei <span class="k">Branch</span> wählst du <span class="k">main</span> und als Ordner <span class="k">/ (root)</span>.</li>
+<li>Klicke auf <span class="k">Save</span>.</li>
+<li>Warte ein bis drei Minuten und lade die Seite neu. Oben erscheint ein Hinweis mit deiner Adresse: <em>Your site is live at ...</em>. Klicke auf den Link.</li>
+</ol>
+<div class="box tip"><b class="t">Geschafft: Deine Seite ist online</b><p>Schicke den Link an dein Handy und prüfe die Seite dort. Die meisten Besucher kommen mit dem Smartphone.</p></div>
+<h3>Etwas ändern</h3>
+<ol class="st">
+<li>Öffne im Repository die Datei <span class="k">index.html</span>.</li>
+<li>Klicke oben rechts auf das Stift-Symbol (<span class="k">Edit this file</span>).</li>
+<li>Ändere den Text oder füge neuen Code von Claude ein und klicke auf <span class="k">Commit changes</span>.</li>
+<li>Nach ein bis zwei Minuten ist die Änderung online.</li>
+</ol>
+<div class="box"><b class="t">Seite zeigt noch nichts oder einen Fehler?</b><ul class="pl"><li>Ist das Repository <span class="k">Public</span> und heißt genau <span class="k">benutzername.github.io</span>?</li><li>Heißt die Datei <span class="k">index.html</span>?</li><li>Hast du etwas gewartet und die Seite mit gedrückter Umschalttaste neu geladen?</li><li>Unter dem Reiter <span class="k">Actions</span> siehst du, ob die Veröffentlichung noch läuft oder Fehler meldet.</li></ul></div>
+<div class="foot"><span>SG-Impact</span><span>9</span></div>
+</section>
+
+<!-- 10 Schritt 7 -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<div class="badge"><b>7</b><span>Rechtliches</span></div>
+<h2>Impressum und Datenschutz</h2>
+<p class="lead">Geschäftsmäßige Webseiten in Deutschland brauchen ein Impressum und in der Regel eine Datenschutzerklärung. Sie müssen von jeder Seite aus erreichbar sein, zum Beispiel über die Fußzeile.</p>
+<div class="box warn"><b class="t">Keine Rechtsberatung</b><p>Dieser Abschnitt ist eine Orientierung und ersetzt keine Beratung. Prüfe die Pflichtangaben für deine Rechtsform. Bei Unsicherheit hilft ein Generator oder eine Rechtsberatung.</p></div>
+<h3>Das gehört in dein Impressum</h3>
+<ul class="pl">
+<li>Dein vollständiger Name oder der Name deiner Firma</li>
+<li>Eine ladungsfähige Anschrift, kein Postfach</li>
+<li>Eine E-Mail-Adresse und einen zweiten schnellen Kontaktweg, zum Beispiel Telefon</li>
+<li>Falls vorhanden: Umsatzsteuer-ID, Handelsregister, Kammer und Berufsbezeichnung</li>
+</ul>
+<h3>Das gehört in die Datenschutzerklärung</h3>
+<ul class="pl">
+<li>Wer verantwortlich ist (du) und wie man dich erreicht</li>
+<li>Dass deine Seite bei GitHub Pages gehostet wird. GitHub verarbeitet dabei technische Daten wie die IP-Adresse der Besucher.</li>
+<li>Welche weiteren Dienste du einbaust, falls du welche nutzt</li>
+<li>Die Rechte der Besucher auf Auskunft, Löschung und Beschwerde</li>
+</ul>
+<h3>So legst du beide Seiten an</h3>
+<ol class="st">
+<li>Erzeuge die Texte mit einem Generator, zum Beispiel von <span class="k">eRecht24</span> oder der <span class="k">IT-Recht Kanzlei</span>. Prüfe, welche Variante für dich kostenlos ist.</li>
+<li>Gehe zu Claude und schreibe: "Baue diesen Text als Seite impressum.html in das gleiche Design wie meine Startseite ein. Hier ist der Text: ..." Wiederhole das für datenschutz.html.</li>
+<li>Lege beide Dateien wie in Schritt 5 über <span class="k">Add file</span> und <span class="k">Create new file</span> im Repository an.</li>
+<li>Prüfe, ob die Links in der Fußzeile deiner Startseite beide Seiten öffnen.</li>
+</ol>
+<div class="foot"><span>SG-Impact</span><span>10</span></div>
+</section>
+
+<!-- 11 Schritt 8 -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<div class="badge"><b>8</b><span>Optional</span></div>
+<h2>Deine eigene Domain</h2>
+<p class="lead">Mit einer eigenen Adresse wie <span class="k">www.malerbetrieb-mueller.de</span> wirkst du professioneller. Das ist freiwillig. Du kannst deine Seite auch erst einmal unter der github.io-Adresse nutzen.</p>
+<h3>Domain kaufen</h3>
+<ol class="st">
+<li>Wähle einen Domain-Anbieter, zum Beispiel IONOS, Strato, Hostinger oder Namecheap. Vergleiche die Preise, achte auf die Verlängerungsgebühr nach dem ersten Jahr.</li>
+<li>Suche nach deinem Wunschnamen, wähle eine passende Endung wie <span class="k">.de</span> und schließe den Kauf ab.</li>
+</ol>
+<h3>Domain bei GitHub eintragen</h3>
+<ol class="st">
+<li>Gehe in deinem Repository zu <span class="k">Settings</span> und dann <span class="k">Pages</span>.</li>
+<li>Bei <span class="k">Custom domain</span> trägst du <span class="k">www.deinefirma.de</span> ein und klickst auf <span class="k">Save</span>.</li>
+</ol>
+<h3>Beim Domain-Anbieter die Verbindung einrichten</h3>
+<p>Öffne die DNS-Einstellungen deiner Domain und lege diese Einträge an:</p>
+<table class="t">
+<tr><th>Typ <span class="k">CNAME</span>, Name <span class="k">www</span></th><td>Ziel: <span class="k">benutzername.github.io</span></td></tr>
+<tr><th>Typ <span class="k">A</span>, Name <span class="k">@</span></th><td>Vier Einträge mit diesen Zielen: <span class="k">185.199.108.153</span> <span class="k">185.199.109.153</span> <span class="k">185.199.110.153</span> <span class="k">185.199.111.153</span></td></tr>
+</table>
+<ol class="st">
+<li>Warte, bis GitHub die Domain erkennt. Das kann einige Minuten bis wenige Stunden dauern.</li>
+<li>Gehe zurück zu <span class="k">Settings</span> und <span class="k">Pages</span> und setze den Haken bei <span class="k">Enforce HTTPS</span>. Dann ist deine Seite verschlüsselt und zeigt das Schloss im Browser.</li>
+</ol>
+<div class="box warn"><b class="t">Haken bei HTTPS lässt sich nicht setzen?</b><p>Das passiert oft direkt nach der Einrichtung. Prüfe, ob beim Anbieter keine anderen A-, AAAA- oder CNAME-Einträge für dieselben Namen stehen. Warte einige Stunden. Hilft das nicht, entferne die Domain bei <span class="k">Custom domain</span>, speichere, trage sie neu ein und warte erneut. Laut GitHub kann es bis zu 24 Stunden dauern.</p></div>
+<div class="foot"><span>SG-Impact</span><span>11</span></div>
+</section>
+
+<!-- 12 Schritt 9 -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<div class="badge"><b>9</b><span>Gefunden werden</span></div>
+<h2>Bring deine Seite zu Google</h2>
+<p class="lead">Eine Seite, die niemand findet, bringt keine Kunden. Mit zwei kostenlosen Google-Werkzeugen legst du die Grundlage.</p>
+<h3>Google Search Console</h3>
+<p>Dort meldest du deine Seite bei Google an und siehst später, wonach Besucher gesucht haben.</p>
+<ol class="st">
+<li>Öffne <span class="k">search.google.com/search-console</span> und melde dich mit einem Google-Konto an.</li>
+<li>Klicke auf <span class="k">Property hinzufügen</span> und wähle <span class="k">URL-Präfix</span>. Trage deine vollständige Adresse ein, zum Beispiel <span class="k">https://www.deinefirma.de/</span>.</li>
+<li>Wähle als Bestätigung die Methode <span class="k">HTML-Tag</span>. Google zeigt dir eine Zeile Code.</li>
+<li>Gib Claude die Zeile und schreibe: "Baue diese Zeile in den Head meiner index.html ein." Kopiere den neuen Code, ersetze ihn bei GitHub über das Stift-Symbol und speichere mit <span class="k">Commit changes</span>.</li>
+<li>Klicke in der Search Console auf <span class="k">Bestätigen</span>.</li>
+<li>Bitte Claude, dir eine <span class="k">sitemap.xml</span> mit deinen Seiten zu schreiben, lege sie bei GitHub an und trage <span class="k">sitemap.xml</span> in der Search Console unter <span class="k">Sitemaps</span> ein.</li>
+</ol>
+<h3>Google Unternehmensprofil</h3>
+<p>Das ist dein Eintrag bei Google Maps und in der lokalen Suche. Für Betriebe mit Region ist das oft der wichtigste Hebel.</p>
+<ol class="st">
+<li>Öffne <span class="k">business.google.com</span> und lege dein Unternehmen an.</li>
+<li>Trage Namen, Kategorie, Telefon, Webseite und dein Einzugsgebiet ein. Wenn du Kunden bei ihnen vor Ort bedienst, wähle ein Servicegebiet statt einer sichtbaren Adresse.</li>
+<li>Bestätige dein Unternehmen. Google bietet dafür je nach Fall Postkarte, Anruf oder Video an.</li>
+<li>Ergänze Fotos, Leistungen und Öffnungszeiten und bitte zufriedene Kunden um eine Bewertung.</li>
+</ol>
+<div class="box tip"><b class="t">Zeit lassen</b><p>Es kann Tage bis Wochen dauern, bis Google deine Seite zeigt. Eine Garantie für bestimmte Plätze gibt es nicht.</p></div>
+<div class="foot"><span>SG-Impact</span><span>12</span></div>
+</section>
+
+<!-- 13 Abschluss -->
+<section class="page">
+<div class="top"><img src="../../assets/logo.svg" alt="SG-Impact"><span>Leitfaden: Webseite mit KI in 1 Tag</span></div>
+<h2>Deine Abschluss-Checkliste</h2>
+<div class="two">
+<ul class="ck">
+<li>Infos und Fotos vorbereitet</li>
+<li>Claude-Konto angelegt</li>
+<li>Seite von Claude geschrieben und geprüft</li>
+<li>GitHub-Konto angelegt</li>
+<li>Repository <span class="k">benutzername.github.io</span> erstellt</li>
+</ul>
+<ul class="ck">
+<li>index.html hochgeladen</li>
+<li>GitHub Pages eingeschaltet, Seite aufgerufen</li>
+<li>Impressum und Datenschutz online und verlinkt</li>
+<li>Seite auf dem Handy getestet</li>
+<li>Search Console und Unternehmensprofil eingerichtet</li>
+</ul>
+</div>
+<h3>Wie es danach weitergeht</h3>
+<p>Mit einer Seite, die online ist, kannst du die ersten Anfragen sammeln. Diese Dinge bringen dich danach weiter:</p>
+<ul class="pl">
+<li>Trage deine Webseite überall ein, wo du auftauchst: Visitenkarte, E-Mail-Signatur, Social-Media-Profile, Fahrzeugbeschriftung.</li>
+<li>Sammle Bewertungen bei zufriedenen Kunden und zeige sie auf deiner Seite, wenn sie echt sind.</li>
+<li>Ergänze nach und nach Arbeitsbeispiele mit Fotos. Echte Beispiele überzeugen mehr als Texte.</li>
+<li>Schaue einmal im Monat in die Search Console, wonach Besucher gesucht haben, und passe deine Texte an.</li>
+</ul>
+<div class="box"><b class="t">Typische Stolpersteine</b><ul class="pl"><li>Die Seite wird nicht angezeigt: Dateiname, Repository-Name und <span class="k">Public</span> prüfen.</li><li>Änderungen erscheinen nicht: Ein bis zwei Minuten warten und mit gedrückter Umschalttaste neu laden.</li><li>Claude vergisst Details: Neuen Chat öffnen und den aktuellen Code einfügen.</li><li>Die Domain funktioniert nicht: DNS-Einträge noch einmal mit Schritt 8 vergleichen.</li></ul></div>
+<div class="endcta"><h3>Du willst mehr Anfragen oder eine professionellere Umsetzung?</h3><p>Wenn deine ersten Umsätze laufen und du mehr herausholen willst, helfe ich dir gern. Ich baue Webseiten für Betriebe, die mehr Anfragen und mehr Sichtbarkeit bei Google bringen.</p><p class="u">sg-impact.de/kontakt.html &nbsp;·&nbsp; +49 151 59102629</p></div>
+<div class="foot"><span>SG-Impact</span><span>13</span></div>
+</section>
+</body>
+</html>
