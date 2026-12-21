@@ -56,7 +56,7 @@ def fill(s):
 
 
 NAV = [('leistungen.html', 'Leistungen'), ('referenzen.html', 'Referenzen'),
-       ('index.html#ueber-mich', 'Über mich'), ('faq.html', 'FAQ')]
+       ('index.html#ueber-mich', 'Über mich'), ('ratgeber.html', 'Ratgeber'), ('faq.html', 'FAQ')]
 
 ORG = {
     '@context': 'https://schema.org',
@@ -192,6 +192,7 @@ def footer():
         '<li><a href="leistungen.html">Leistungen</a></li>'
         '<li><a href="referenzen.html">Referenzen</a></li>'
         '<li><a href="index.html#ueber-mich">Über mich</a></li>'
+        '<li><a href="ratgeber.html">Ratgeber</a></li>'
         '<li><a href="faq.html">FAQ</a></li>'
         '<li><a href="kontakt.html">Kontakt</a></li>'
         '</ul></div>'

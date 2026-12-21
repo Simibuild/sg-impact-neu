@@ -369,3 +369,21 @@ footer p{color:rgba(255,255,255,.72);max-width:340px}
   .radar .pin{opacity:1;transform:none}
   .radar .ping{display:none}
 }
+/* Ratgeber */
+.article{max-width:760px;margin:0 auto;color:var(--ink-2);font-size:1.06rem;line-height:1.75}
+.article h2{margin:2.2em 0 .6em;font-size:clamp(1.45rem,2.6vw,1.9rem)}
+.article h3{margin:1.6em 0 .4em;font-size:1.2rem}
+.article ul,.article ol{padding-left:1.3em}.article li{margin:.35em 0}
+.article table{width:100%;border-collapse:collapse;margin:1.4em 0;font-size:.96rem;background:#fff;border-radius:var(--r-md);overflow:hidden;box-shadow:var(--shadow-sm)}
+.article th,.article td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.article th{background:var(--accent-tint);color:var(--ink)}
+.art-kurz{background:var(--accent-tint);border:1px solid #F0D2C0;border-left:4px solid var(--accent);border-radius:var(--r-md);padding:18px 22px;margin:0 0 1.8em}
+.art-kurz strong{display:block;color:var(--ink);margin-bottom:4px}.art-kurz p{margin:0}
+.art-faq details{background:#fff;border:1px solid var(--line);border-radius:var(--r-md);padding:14px 18px;margin:10px 0}
+.art-faq summary{cursor:pointer;font-weight:700;color:var(--ink)}.art-faq details p{margin:.6em 0 0}
+.art-autor{display:flex;gap:16px;align-items:center;margin-top:2.4em;padding:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r-lg)}
+.art-autor img{border-radius:50%;width:72px;height:72px;object-fit:cover;flex:none}
+.art-autor p{margin:0;font-size:.96rem}.art-autor strong{display:block;color:var(--ink)}
+.art-quellen{margin-top:2em;font-size:.92rem}.art-quellen h2{font-size:1.1rem}
+.card .tag{align-self:flex-start}
+@media (max-width:600px){.article table{display:block;overflow-x:auto}}

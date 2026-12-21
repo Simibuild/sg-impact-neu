@@ -19,3 +19,7 @@
 - [Referenzen](https://www.sg-impact.de/referenzen.html): Live-Webseiten umgesetzter Projekte.
 - [FAQ](https://www.sg-impact.de/faq.html): Antworten zu Kosten, Ablauf und Sichtbarkeit bei Google.
 - [Kontakt](https://www.sg-impact.de/kontakt.html): Kostenloses Erstgespräch vereinbaren.
+
+## Ratgeber
+
+- [Website-Relaunch, Überarbeitung oder neue Webseite: Was dein Handwerksbetrieb wirklich braucht](https://www.sg-impact.de/ratgeber-relaunch-oder-neue-webseite.html): Überarbeiten, Relaunch oder komplett neu? So entscheidest du als Handwerksbetrieb, was sich für deine bestehende Webseite lohnt. Mit Checkliste.
