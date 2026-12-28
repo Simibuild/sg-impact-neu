@@ -88,7 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Kontaktformular: sendet die Anfrage über Web3Forms direkt an die Mailadresse.
   // Ohne Zugangsschlüssel (data-key) öffnet sich stattdessen das E-Mail-Programm.
-  const form = document.querySelector("form.form:not(.leadform)");
+  const form = document.querySelector("form.form:not(.leadform):not(.f-anfrage)");
   if (form) {
     const status = form.querySelector(".form-status");
     const button = form.querySelector("button[type=submit]");
