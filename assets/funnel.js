@@ -1,19 +1,12 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const KEY = "sg-entwurf";
   // Auf dem eigenen Rechner (Vorschau) wird nie etwas verschickt.
   const preview = location.protocol === "file:" || ["localhost", "127.0.0.1"].includes(location.hostname);
-  const store = {
-    get() { try { return JSON.parse(sessionStorage.getItem(KEY)); } catch { return null; } },
-    set(v) { try { sessionStorage.setItem(KEY, JSON.stringify(v)); } catch {} },
-    clear() { try { sessionStorage.removeItem(KEY); } catch {} },
-  };
-  const send = async (form, subject, extra = {}) => {
+  const send = async (form, subject) => {
     if (preview) return;
     const data = new FormData(form);
     data.append("access_key", form.dataset.key);
     data.append("subject", subject);
     data.append("from_name", "SG-Impact Webseite");
-    Object.entries(extra).forEach(([k, v]) => data.append(k, v));
     const res = await fetch("https://api.web3forms.com/submit", { method: "POST", body: data, headers: { Accept: "application/json" } });
     const json = await res.json();
     if (!json.success) throw new Error(json.message || "Versand fehlgeschlagen");
@@ -62,7 +55,6 @@ document.addEventListener("DOMContentLoaded", () => {
       const v = (n) => form.elements[n].value.trim();
       try {
         await send(form, "Neue Entwurf-Anfrage: " + v("betrieb") + ", " + v("ort"));
-        store.set({ name: v("name"), phone: v("phone"), betrieb: v("betrieb") });
         location.href = "danke.html";
       } catch {
         say(form, "Das hat leider nicht geklappt. Bitte versuch es noch einmal oder ruf mich an: 0151 59102629.", "err");
@@ -76,28 +68,4 @@ document.addEventListener("DOMContentLoaded", () => {
   const main = document.querySelector(".f-cta .btn");
   if (bar && main && "IntersectionObserver" in window)
     new IntersectionObserver(([e]) => bar.classList.toggle("an", !e.isIntersecting), { threshold: 0.6 }).observe(main);
-
-  // Danke-Seite: Wunschzeit für den Anruf
-  const time = document.querySelector("form.f-time");
-  if (time) {
-    const lead = store.get();
-    if (!lead) return; // ohne Anfrage bleibt die Zeitwahl ausgeblendet
-    time.hidden = false;
-    time.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const button = time.querySelector("[type=submit]");
-      button.disabled = true;
-      say(time, "Wird gesendet …");
-      try {
-        await send(time, "Wunschzeit für den Anruf: " + lead.betrieb, lead);
-        store.clear();
-        time.querySelectorAll("input").forEach((el) => (el.disabled = true));
-        button.hidden = true;
-        say(time, "Danke, deine Wunschzeit ist notiert.", "ok");
-      } catch {
-        say(time, "Das hat leider nicht geklappt. Deine Anfrage ist trotzdem da, ich rufe dich an.", "err");
-        button.disabled = false;
-      }
-    });
-  }
 });

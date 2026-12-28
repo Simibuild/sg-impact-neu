@@ -42,8 +42,6 @@
 .f-ok{width:64px;height:64px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:1.8rem;font-weight:800;margin-bottom:22px}
 @media (prefers-reduced-motion:no-preference){.f-ok{animation:fOk .6s cubic-bezier(.2,.8,.2,1.4) both}}
 @keyframes fOk{from{transform:scale(0)}to{transform:none}}
-.f-time{margin:32px 0 0}
-.f-time h2{font-size:1.4rem}
 .ref-img.f-full img{object-fit:contain}
 @media (max-width:1000px){.f-grid{grid-template-columns:minmax(0,1fr);gap:40px}}
 @media (max-width:640px){
